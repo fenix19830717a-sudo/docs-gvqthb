@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://news-r8sxti.prompt-gacha.com/sitemap.xml
